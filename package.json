@@ -1,0 +1,24 @@
+{
+  "name": "probe",
+  "version": "0.1.0",
+  "description": "A public Grok Bot connector that checks another MCP URL and returns one card.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "probe": "src/cli.ts"
+  },
+  "scripts": {
+    "check": "tsx src/cli.ts",
+    "start": "tsx src/server.ts",
+    "fixture": "tsx src/fixture.ts",
+    "test": "tsx --test test/check.test.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

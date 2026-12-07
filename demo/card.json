@@ -1,0 +1,31 @@
+{
+  "url": "http://127.0.0.1:44125/",
+  "checks": [
+    {
+      "name": "reachable",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "tools_list",
+      "pass": true,
+      "detail": "2 tool(s)"
+    },
+    {
+      "name": "inline_card",
+      "pass": true,
+      "detail": "_meta[openai/outputTemplate]"
+    },
+    {
+      "name": "writes_marked",
+      "pass": true,
+      "detail": "1 write tool(s) marked"
+    },
+    {
+      "name": "no_token",
+      "pass": true,
+      "detail": "initialize and tools/list succeeded with no Authorization header"
+    }
+  ],
+  "checkedAt": "2026-12-07T07:45:00.756Z"
+}
